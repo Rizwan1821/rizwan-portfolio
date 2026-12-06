@@ -32,10 +32,15 @@ class Projects extends React.Component {
             </div>
           </Fade>
         </div>
+        <h2>Featured projects</h2>
         <div className="repo-cards-div-main">
-          {projects.data.map((project) => (
+          {projects.data.filter(project => project.featured).map((project) => (
             <GithubRepoCard repo={project} theme={theme} key={project.id} />
           ))}
+        </div>
+        <h2>Project archive</h2>
+        <div className="repo-cards-div-main">
+          {projects.data.filter(project => !project.featured).map(project => <GithubRepoCard repo={project} theme={theme} key={project.id} />)}
         </div>
         <Button
           text="View GitHub Profile"
