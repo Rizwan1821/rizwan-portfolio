@@ -195,4 +195,5 @@ export const materialTealTheme = {
   splashBg: "#05505E",
 };
 
-export const chosenTheme = blueTheme;
+export const rizTheme = { ...blueTheme, body: "#F4F3EF", text: "#252525", expTxtColor: "#111111", highlight: "#FFFFFF", dark: "#111111", secondaryText: "#565656", imageHighlight: "#A3262E", compImgHighlight: "#E6E6E6", jacketColor: "#343434", headerColor: "#E8DFDB", splashBg: "#252525" };
+export const chosenTheme = rizTheme;
