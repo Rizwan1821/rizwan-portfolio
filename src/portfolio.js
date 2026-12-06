@@ -19,7 +19,7 @@ const greeting = {
   logo_name: "RizwanAbdul",
   nickname: "Cybersecurity Undergraduate",
   subTitle:
-    "Cybersecurity undergraduate focused on Security Operations, Network Security, Digital Forensics, Threat Detection, Incident Response, and Security Analysis.",
+    "B.Tech CSE (Cyber Security), expected May 2027. Interested in defensive security, application security and secure software engineering. Open to technical internships. Explore my AI-assisted project portfolio and documented engineering exercises.",
   resumeLink: "/resume",
   portfolio_repository: "https://github.com/Rizwan1821",
   githubProfile: "https://github.com/Rizwan1821",
@@ -161,12 +161,16 @@ const certifications = {
 };
 
 const experience = {
-  title: "Hands-on Security Experience",
-  subtitle: "Security Practice & Investigation Work",
+  title: "Experience & Security Practice",
+  subtitle: "Internship and independent learning",
   description:
     "Hands-on cybersecurity work covering network traffic inspection, Linux and Kali Linux experimentation, digital forensics, RAM acquisition, disk imaging, and security investigation fundamentals.",
   header_image_path: "experience.svg",
   sections: [
+    {
+      title: "Internship",
+      experiences: [{ title: "Cyber Security Intern", company: "Synthoquest", company_url: "", logo_path: "education.svg", duration: "May–June 2026 (one month)", location: "India", description: "Completed a one-month cybersecurity internship.", color: "#1679A7" }],
+    },
     {
       title: "Security Projects",
       experiences: [
@@ -209,48 +213,258 @@ const experience = {
 };
 
 const projectsHeader = {
-  title: "Cybersecurity Projects",
-  description:
-    "Selected projects and practical work aligned with my cybersecurity, networking, digital forensics, and web development experience.",
-  avatar_image_path: "projects_image.svg",
+  "title": "Security engineering projects",
+  "description": "Four featured cybersecurity projects and eight additional independent prototypes. AI-assisted development; repository verification records are linked separately from personal hands-on testing.",
+  "avatar_image_path": "projects_image.svg"
 };
 
 const projects = {
-  data: [
+  "data": [
     {
-      id: "network-traffic-analysis",
-      name: "Network Traffic Analysis & Security Monitoring",
-      description:
-        "Wireshark-based packet capture and analysis covering HTTP traffic, source/destination IP filtering, Apache and MySQL communication, protocols, ports, endpoints, and traffic flows.",
-      languages: [
-        { name: "Wireshark", iconifyClass: "simple-icons:wireshark" },
-        { name: "TCP/IP", iconifyClass: "simple-icons:internetexplorer" },
-        { name: "HTTP", iconifyClass: "simple-icons:googlechrome" },
-      ],
+      "id": "firehothram",
+      "name": "FireHothram — Ember Trap",
+      "description": "Defensive monitoring and incident investigation with sensor events, rule-based correlation, administrator-approved response and signed evidence snapshots.",
+      "featured": true,
+      "url": "https://github.com/Rizwan1821/firehothram",
+      "evidenceUrl": "https://github.com/Rizwan1821/firehothram/blob/main/docs/VERIFICATION.md",
+      "limitation": "Prototype for authorized local security operations; not an enterprise SIEM.",
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "ion-logo-python"
+        },
+        {
+          "name": "Flask",
+          "iconifyClass": "simple-icons:flask"
+        },
+        {
+          "name": "SQLite",
+          "iconifyClass": "simple-icons:sqlite"
+        }
+      ]
     },
     {
-      id: "digital-forensics-memory-analysis",
-      name: "Digital Forensics & Memory Analysis",
-      description:
-        "Hands-on forensic exercises involving volatile memory acquisition, disk imaging, evidence integrity, and Linux-based evidence collection using LiME and DCFLDD.",
-      languages: [
-        { name: "Kali Linux", iconifyClass: "simple-icons:kalilinux" },
-        { name: "LiME", iconifyClass: "simple-icons:linux" },
-        { name: "DCFLDD", iconifyClass: "simple-icons:linux" },
-      ],
+      "id": "rz-guard",
+      "name": "RZ Guard",
+      "description": "Static source analysis of Python and selected JavaScript/TypeScript patterns, with revision comparisons, coverage gaps and SARIF exports.",
+      "featured": true,
+      "url": "https://github.com/Rizwan1821/rz-guard",
+      "evidenceUrl": "https://github.com/Rizwan1821/rz-guard/blob/main/docs/testing.md",
+      "limitation": "Focused syntactic checks; findings require human review.",
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "ion-logo-python"
+        },
+        {
+          "name": "JavaScript",
+          "iconifyClass": "simple-icons:javascript"
+        },
+        {
+          "name": "SQLite",
+          "iconifyClass": "simple-icons:sqlite"
+        }
+      ]
     },
     {
-      id: "urbanseva",
-      name: "UrbanSeva — Community Service Platform",
-      description:
-        "Web platform for connecting users with local service providers, including profile management, administrative operations, server-side logic, API communication, and access-control considerations.",
-      languages: [
-        { name: "Node.js", iconifyClass: "devicon-plain:nodejs-wordmark" },
-        { name: "JavaScript", iconifyClass: "logos-javascript" },
-        { name: "REST APIs", iconifyClass: "simple-icons:fastapi" },
-      ],
+      "id": "TraceLock",
+      "name": "TraceLock",
+      "description": "Authentication log investigation with sliding-window detection, source digests and verifiable evidence journals.",
+      "featured": true,
+      "url": "https://github.com/Rizwan1821/TraceLock",
+      "evidenceUrl": "https://github.com/Rizwan1821/TraceLock/blob/main/LEARNING.md",
+      "limitation": "Heuristic findings are investigation leads, not proof of compromise.",
+      "languages": [
+        {
+          "name": "Java",
+          "iconifyClass": "simple-icons:openjdk"
+        },
+        {
+          "name": "Maven",
+          "iconifyClass": "simple-icons:apachemaven"
+        }
+      ]
     },
-  ],
+    {
+      "id": "riz-campus",
+      "name": "R1 Arena",
+      "description": "Defensive training range with randomized synthetic investigations, short-lived Docker labs and instructor progress tracking.",
+      "featured": true,
+      "url": "https://github.com/Rizwan1821/riz-campus",
+      "evidenceUrl": "https://github.com/Rizwan1821/riz-campus/blob/main/docs/testing.md",
+      "limitation": "Controlled exercises, not a general-purpose penetration testing range.",
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "ion-logo-python"
+        },
+        {
+          "name": "Docker",
+          "iconifyClass": "simple-icons:docker"
+        },
+        {
+          "name": "Linux",
+          "iconifyClass": "simple-icons:linux"
+        }
+      ]
+    },
+    {
+      "id": "riz-network",
+      "name": "RIZ Network",
+      "description": "Local TCP service reachability checks and encrypted backup verification.",
+      "featured": false,
+      "url": "https://github.com/Rizwan1821/riz-network",
+      "evidenceUrl": "https://github.com/Rizwan1821/riz-network/blob/main/docs/testing.md",
+      "limitation": "Reachability does not establish application health.",
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "ion-logo-python"
+        },
+        {
+          "name": "SQLite",
+          "iconifyClass": "simple-icons:sqlite"
+        },
+        {
+          "name": "Linux",
+          "iconifyClass": "simple-icons:linux"
+        }
+      ]
+    },
+    {
+      "id": "riz-vault",
+      "name": "RIZ Vault",
+      "description": "Encrypted local document storage, source-line search and time-limited redacted excerpt sharing.",
+      "featured": false,
+      "url": "https://github.com/Rizwan1821/riz-vault",
+      "evidenceUrl": "https://github.com/Rizwan1821/riz-vault/blob/main/docs/testing.md",
+      "limitation": "Redactions require manual review.",
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "ion-logo-python"
+        },
+        {
+          "name": "SQLite",
+          "iconifyClass": "simple-icons:sqlite"
+        }
+      ]
+    },
+    {
+      "id": "rz404",
+      "name": "RZ404",
+      "description": "Privacy ledger for owner-supplied profile excerpts and exposure indicator changes.",
+      "featured": false,
+      "url": "https://github.com/Rizwan1821/rz404",
+      "evidenceUrl": "https://github.com/Rizwan1821/rz404/blob/main/docs/testing.md",
+      "limitation": "Not an internet-wide scanner.",
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "ion-logo-python"
+        },
+        {
+          "name": "SQLite",
+          "iconifyClass": "simple-icons:sqlite"
+        }
+      ]
+    },
+    {
+      "id": "r1-shield",
+      "name": "R1 Shield",
+      "description": "Multilingual scam-indicator review with optional local screenshot OCR.",
+      "featured": false,
+      "url": "https://github.com/Rizwan1821/r1-shield",
+      "evidenceUrl": "https://github.com/Rizwan1821/r1-shield/blob/main/docs/testing.md",
+      "limitation": "Rule-based warnings, not definitive fraud judgments.",
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "ion-logo-python"
+        },
+        {
+          "name": "JavaScript",
+          "iconifyClass": "simple-icons:javascript"
+        }
+      ]
+    },
+    {
+      "id": "rz-verify",
+      "name": "RZ Verify",
+      "description": "Evidence dossiers for job and internship claims and conflicting observations.",
+      "featured": false,
+      "url": "https://github.com/Rizwan1821/rz-verify",
+      "evidenceUrl": "https://github.com/Rizwan1821/rz-verify/blob/main/docs/testing.md",
+      "limitation": "Does not certify employers or recruiters.",
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "ion-logo-python"
+        },
+        {
+          "name": "SQLite",
+          "iconifyClass": "simple-icons:sqlite"
+        }
+      ]
+    },
+    {
+      "id": "r1-access",
+      "name": "R1 Access",
+      "description": "HTML accessibility checks and revision comparison with manual review records.",
+      "featured": false,
+      "url": "https://github.com/Rizwan1821/r1-access",
+      "evidenceUrl": "https://github.com/Rizwan1821/r1-access/blob/main/docs/testing.md",
+      "limitation": "Not accessibility certification.",
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "ion-logo-python"
+        },
+        {
+          "name": "HTML",
+          "iconifyClass": "simple-icons:html5"
+        }
+      ]
+    },
+    {
+      "id": "r1-box",
+      "name": "R1 Box",
+      "description": "Delivery handover simulation with single-use pickup passes and role boundaries.",
+      "featured": false,
+      "url": "https://github.com/Rizwan1821/r1-box",
+      "evidenceUrl": "https://github.com/Rizwan1821/r1-box/blob/main/docs/testing.md",
+      "limitation": "Software simulation without physical locker control.",
+      "languages": [
+        {
+          "name": "Node.js",
+          "iconifyClass": "devicon-plain:nodejs-wordmark"
+        },
+        {
+          "name": "SQLite",
+          "iconifyClass": "simple-icons:sqlite"
+        }
+      ]
+    },
+    {
+      "id": "ra1-civic",
+      "name": "RA1 Civic",
+      "description": "Local issue reporting with geographic duplicate review and moderation.",
+      "featured": false,
+      "url": "https://github.com/Rizwan1821/ra1-civic",
+      "evidenceUrl": "https://github.com/Rizwan1821/ra1-civic/blob/main/docs/testing.md",
+      "limitation": "No municipal integration.",
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "ion-logo-python"
+        },
+        {
+          "name": "SQLite",
+          "iconifyClass": "simple-icons:sqlite"
+        }
+      ]
+    }
+  ]
 };
 
 const publicationsHeader = {
