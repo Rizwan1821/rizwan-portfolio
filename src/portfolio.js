@@ -406,63 +406,6 @@ const projects = {
           "iconifyClass": "simple-icons:sqlite"
         }
       ]
-    },
-    {
-      "id": "r1-access",
-      "name": "R1 Access",
-      "description": "HTML accessibility checks and revision comparison with manual review records.",
-      "featured": false,
-      "url": "https://github.com/Rizwan1821/r1-access",
-      "evidenceUrl": "https://github.com/Rizwan1821/r1-access/blob/main/docs/testing.md",
-      "limitation": "Not accessibility certification.",
-      "languages": [
-        {
-          "name": "Python",
-          "iconifyClass": "ion-logo-python"
-        },
-        {
-          "name": "HTML",
-          "iconifyClass": "simple-icons:html5"
-        }
-      ]
-    },
-    {
-      "id": "r1-box",
-      "name": "R1 Box",
-      "description": "Delivery handover simulation with single-use pickup passes and role boundaries.",
-      "featured": false,
-      "url": "https://github.com/Rizwan1821/r1-box",
-      "evidenceUrl": "https://github.com/Rizwan1821/r1-box/blob/main/docs/testing.md",
-      "limitation": "Software simulation without physical locker control.",
-      "languages": [
-        {
-          "name": "Node.js",
-          "iconifyClass": "devicon-plain:nodejs-wordmark"
-        },
-        {
-          "name": "SQLite",
-          "iconifyClass": "simple-icons:sqlite"
-        }
-      ]
-    },
-    {
-      "id": "ra1-civic",
-      "name": "RA1 Civic",
-      "description": "Local issue reporting with geographic duplicate review and moderation.",
-      "featured": false,
-      "url": "https://github.com/Rizwan1821/ra1-civic",
-      "evidenceUrl": "https://github.com/Rizwan1821/ra1-civic/blob/main/docs/testing.md",
-      "limitation": "No municipal integration.",
-      "languages": [
-        {
-          "name": "Python",
-          "iconifyClass": "ion-logo-python"
-        },
-        {
-          "name": "SQLite",
-          "iconifyClass": "simple-icons:sqlite"
-        }
-      ]
     }
   ]
 };
