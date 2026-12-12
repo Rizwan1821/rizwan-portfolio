@@ -26,4 +26,7 @@ jobs:
             const path = html.match(new RegExp('/index-[A-Z0-9]+[.]' + ext + '"'))[0].slice(0, -1);
             if (!statSync('build' + path).size) throw Error(path);
           }
+          for (const route of ['home','projects','education','experience','contact','resume','splash']) {
+            if (readFileSync('build/' + route + '/index.html', 'utf8') !== html) throw Error(route);
+          }
           JS

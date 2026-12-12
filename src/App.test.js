@@ -73,3 +73,17 @@ it("keeps the three internships distinct from independent projects", () => {
   ReactDOM.unmountComponentAtNode(div);
   window.history.replaceState({}, "", "/projects");
 });
+
+it("does not describe a past internship as current employment in search metadata", () => {
+  const { Helmet } = require("react-helmet");
+  const div = document.createElement("div");
+  ReactDOM.render(<App />, div);
+  const script = Helmet.peek().scriptTags.find(item => item.type === "application/ld+json");
+  const profile = JSON.parse(script.innerHTML);
+  assert.equal(profile.name, "Rizwan Abdul");
+  assert.deepEqual(profile.sameAs, ["https://github.com/Rizwan1821"]);
+  for (const field of ["worksFor", "jobTitle", "email", "telephone", "address"]) {
+    assert.equal(field in profile, false);
+  }
+  ReactDOM.unmountComponentAtNode(div);
+});
