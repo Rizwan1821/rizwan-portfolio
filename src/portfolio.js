@@ -19,7 +19,7 @@ const greeting = {
   logo_name: "RizwanAbdul",
   nickname: "Cybersecurity Undergraduate",
   subTitle:
-    "B.Tech CSE (Cyber Security), expected May 2027. Interested in defensive security, application security and secure software engineering. Open to technical internships. Explore my AI-assisted project portfolio and documented engineering exercises.",
+    "B.Tech CSE (Cyber Security), expected 2027. Interested in defensive security, application security and secure software engineering. Open to technical internships. Explore my AI-assisted project portfolio and documented engineering exercises.",
   resumeLink: "/resume",
   portfolio_repository: "https://github.com/Rizwan1821",
   githubProfile: "https://github.com/Rizwan1821",
@@ -162,14 +162,37 @@ const certifications = {
 
 const experience = {
   title: "Experience & Security Practice",
-  subtitle: "Internship and independent learning",
+  subtitle: "Internships and independent learning",
   description:
     "Hands-on cybersecurity work covering network traffic inspection, Linux and Kali Linux experimentation, digital forensics, RAM acquisition, disk imaging, and security investigation fundamentals.",
   header_image_path: "experience.svg",
   sections: [
     {
-      title: "Internship",
-      experiences: [{ title: "Cyber Security Intern", company: "Synthoquest", company_url: "", logo_path: "education.svg", duration: "May–June 2026 (one month)", location: "India", description: "Completed a one-month cybersecurity internship.", color: "#1679A7" }],
+      title: "Internships",
+      experiences: [
+        {
+          title: "Cybersecurity Intern",
+          company: "Synthoquest Private Limited",
+          logo_path: "education.svg",
+          duration: "18 May – 3 July 2026",
+          description: "Studied network security, threat analysis and incident response in a programme run with APSCHE.",
+        },
+        {
+          title: "Cybersecurity Intern",
+          company: "Datavalley India Pvt. Ltd.",
+          logo_path: "education.svg",
+          duration: "5 May – 27 June 2026",
+          location: "Online",
+          description: "Completed a short-term cybersecurity internship in collaboration with APSCHE.",
+        },
+        {
+          title: "Cloud Computing Intern",
+          company: "Micro Information Technology Services",
+          logo_path: "education.svg",
+          duration: "One month in 2025",
+          description: "Completed the cloud computing internship programme. The certificate was issued on 1 June 2025.",
+        },
+      ],
     },
     {
       title: "Security Projects",
@@ -322,7 +345,7 @@ const projects = {
       "description": "RIZ Network serves private sites with Nginx and isolated application containers. It checks health before switching traffic and keeps the previous release for rollback.",
       "featured": false,
       "url": "https://github.com/Rizwan1821/riz-network",
-      "evidenceUrl": "https://github.com/Rizwan1821/riz-network/blob/c0dbf2479d2aa74ef1682621f4a00a9e572ebe05/docs/testing.md",
+      "evidenceUrl": "https://github.com/Rizwan1821/riz-network/blob/293bd7db188e5be88cf0d350a286496e93ac297e/docs/testing.md",
       "limitation": "Live Tailscale and Headscale connectivity still needs validation.",
       "languages": [
         {
@@ -338,8 +361,8 @@ const projects = {
           "iconifyClass": "simple-icons:linux"
         }
       ],
-      "screenshotUrl": "https://github.com/Rizwan1821/riz-network/blob/c0dbf2479d2aa74ef1682621f4a00a9e572ebe05/screenshots/probe-cli.png",
-      "changeUrl": "https://github.com/Rizwan1821/riz-network/pull/5"
+      "screenshotUrl": "https://github.com/Rizwan1821/riz-network/blob/293bd7db188e5be88cf0d350a286496e93ac297e/screenshots/probe-cli.png",
+      "changeUrl": "https://github.com/Rizwan1821/riz-network/pull/6"
     },
     {
       "id": "riz-vault",

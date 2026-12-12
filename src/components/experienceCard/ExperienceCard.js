@@ -72,6 +72,7 @@ class ExperienceCard extends Component {
                     className="experience-card-company"
                     style={{ color: theme.text }}
                   >
+                    {experience.company_url ? (
                     <a
                       href={experience["company_url"]}
                       target="_blank"
@@ -79,6 +80,7 @@ class ExperienceCard extends Component {
                     >
                       {experience["company"]}
                     </a>
+                    ) : experience.company}
                   </p>
                 </div>
                 <div>
@@ -105,7 +107,6 @@ class ExperienceCard extends Component {
                   marginTop: 20,
                 }}
               >
-                <div className="repo-description" />
                 {experience["description"]}
               </div>
             </div>

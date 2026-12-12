@@ -10,7 +10,7 @@ export default function ExperienceAccordion({ sections, theme }) {
           <summary style={{ borderColor: theme.headerColor, color: theme.text }}>{title}</summary>
           {experiences.map((experience, index) => (
             <ExperienceCard
-              key={experience.title}
+              key={experience.company + experience.title}
               index={index}
               totalCards={experiences.length}
               experience={experience}

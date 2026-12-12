@@ -59,3 +59,17 @@ it("keeps resume access local with a download fallback", () => {
   ReactDOM.unmountComponentAtNode(div);
   window.history.replaceState({}, "", "/projects");
 });
+
+it("keeps the three internships distinct from independent projects", () => {
+  window.history.pushState({}, "", "/experience");
+  const div = document.createElement("div");
+  ReactDOM.render(<App />, div);
+  const section = div.querySelector("details");
+  assert.equal(section.querySelector("summary").textContent, "Internships");
+  assert.deepEqual(Array.from(section.querySelectorAll(".experience-card-company"), el => el.textContent),
+    ["Synthoquest Private Limited", "Datavalley India Pvt. Ltd.", "Micro Information Technology Services"]);
+  assert.equal(section.querySelectorAll('a[href=""]').length, 0);
+  assert.ok(section.textContent.includes("18 May – 3 July 2026"));
+  ReactDOM.unmountComponentAtNode(div);
+  window.history.replaceState({}, "", "/projects");
+});
