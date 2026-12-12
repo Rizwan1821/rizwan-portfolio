@@ -131,3 +131,9 @@
 .featured-grid { margin: 24px 0 !important; }
 @media (max-width: 768px) { .repo-card-div { flex-basis: 100%; padding: 20px; } }
 @media (prefers-reduced-motion: reduce) { .repo-card-div { transition: none; } }
+
+.repo-card-div { display: flex; flex-direction: column; overflow-wrap: anywhere; }
+.repo-card-div .repo-description { -webkit-line-clamp: unset; margin-bottom: 0; }
+.repo-card-div .repo-stack { margin: auto 0 0; padding-top: .75rem; font-weight: 600; }
+.repo-actions { gap: .25rem 1.1rem; }
+.repo-actions a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: .2em; }

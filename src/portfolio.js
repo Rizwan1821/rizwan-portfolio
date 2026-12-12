@@ -1,7 +1,7 @@
 /* Personal portfolio content */
 
 const settings = {
-  isSplash: true,
+  isSplash: false,
 };
 
 const seo = {
@@ -214,7 +214,7 @@ const experience = {
 
 const projectsHeader = {
   "title": "Security engineering projects",
-  "description": "Four featured cybersecurity projects and eight additional independent prototypes. AI-assisted development; repository verification records are linked separately from personal hands-on testing.",
+  "description": "Explore the implementation, test notes and screenshots for each project. Development was AI-assisted. The linked checks document automated testing.",
   "avatar_image_path": "projects_image.svg"
 };
 
@@ -223,11 +223,11 @@ const projects = {
     {
       "id": "firehothram",
       "name": "FireHothram — Ember Trap",
-      "description": "Defensive monitoring and incident investigation with sensor events, rule-based correlation, administrator-approved response and signed evidence snapshots.",
+      "description": "CHINNU links defensive sensor events to incident review. Administrative decisions and their audit entries share one database transaction.",
       "featured": true,
       "url": "https://github.com/Rizwan1821/firehothram",
-      "evidenceUrl": "https://github.com/Rizwan1821/firehothram/blob/main/docs/VERIFICATION.md",
-      "limitation": "Prototype for authorized local security operations; not an enterprise SIEM.",
+      "evidenceUrl": "https://github.com/Rizwan1821/firehothram/blob/69f7830a7b6738f3e32d0d0c4914bd665bb61583/docs/VERIFICATION.md",
+      "limitation": "Signed audit records cover new events. Older events have no retroactive signature.",
       "languages": [
         {
           "name": "Python",
@@ -241,16 +241,39 @@ const projects = {
           "name": "SQLite",
           "iconifyClass": "simple-icons:sqlite"
         }
-      ]
+      ],
+      "screenshotUrl": "https://github.com/Rizwan1821/firehothram/blob/69f7830a7b6738f3e32d0d0c4914bd665bb61583/docs/images/chinnu-response.png",
+      "changeUrl": "https://github.com/Rizwan1821/firehothram/pull/1"
+    },
+    {
+      "id": "TraceLock",
+      "name": "TraceLock",
+      "description": "TraceLock processes authentication logs in time windows and records a source digest so an investigator can verify the resulting journal.",
+      "featured": true,
+      "url": "https://github.com/Rizwan1821/TraceLock",
+      "evidenceUrl": "https://github.com/Rizwan1821/TraceLock/blob/036b508c4c42b050efdc9bb4dab02e6b4e792b14/LEARNING.md",
+      "limitation": "A reviewer needs a trusted reference digest to detect replacement of the entire journal.",
+      "languages": [
+        {
+          "name": "Java",
+          "iconifyClass": "simple-icons:openjdk"
+        },
+        {
+          "name": "Maven",
+          "iconifyClass": "simple-icons:apachemaven"
+        }
+      ],
+      "screenshotUrl": "https://github.com/Rizwan1821/TraceLock/blob/036b508c4c42b050efdc9bb4dab02e6b4e792b14/docs/images/triage-run.png",
+      "changeUrl": "https://github.com/Rizwan1821/TraceLock/pull/3"
     },
     {
       "id": "rz-guard",
       "name": "RZ Guard",
-      "description": "Static source analysis of Python and selected JavaScript/TypeScript patterns, with revision comparisons, coverage gaps and SARIF exports.",
+      "description": "RZ Guard compares source revisions, flags gaps in scan coverage and exports review findings. An interrupted scan returns an error and leaves history untouched.",
       "featured": true,
       "url": "https://github.com/Rizwan1821/rz-guard",
-      "evidenceUrl": "https://github.com/Rizwan1821/rz-guard/blob/main/docs/testing.md",
-      "limitation": "Focused syntactic checks; findings require human review.",
+      "evidenceUrl": "https://github.com/Rizwan1821/rz-guard/blob/3da3a172812502f28dc01fac6f3e9cb53157666f/docs/testing.md",
+      "limitation": "Static rules can miss issues. Each finding needs review.",
       "languages": [
         {
           "name": "Python",
@@ -264,35 +287,18 @@ const projects = {
           "name": "SQLite",
           "iconifyClass": "simple-icons:sqlite"
         }
-      ]
-    },
-    {
-      "id": "TraceLock",
-      "name": "TraceLock",
-      "description": "Authentication log investigation with sliding-window detection, source digests and verifiable evidence journals.",
-      "featured": true,
-      "url": "https://github.com/Rizwan1821/TraceLock",
-      "evidenceUrl": "https://github.com/Rizwan1821/TraceLock/blob/main/LEARNING.md",
-      "limitation": "Heuristic findings are investigation leads, not proof of compromise.",
-      "languages": [
-        {
-          "name": "Java",
-          "iconifyClass": "simple-icons:openjdk"
-        },
-        {
-          "name": "Maven",
-          "iconifyClass": "simple-icons:apachemaven"
-        }
-      ]
+      ],
+      "screenshotUrl": "https://github.com/Rizwan1821/rz-guard/blob/3da3a172812502f28dc01fac6f3e9cb53157666f/screenshots/review-desk.png",
+      "changeUrl": "https://github.com/Rizwan1821/rz-guard/pull/2"
     },
     {
       "id": "riz-campus",
       "name": "R1 Arena",
-      "description": "Defensive training range with randomized synthetic investigations, short-lived Docker labs and instructor progress tracking.",
+      "description": "R1 Arena runs short defensive exercises in isolated Docker sessions. A failed cleanup keeps its slot reserved until the service reconciles the container state.",
       "featured": true,
       "url": "https://github.com/Rizwan1821/riz-campus",
-      "evidenceUrl": "https://github.com/Rizwan1821/riz-campus/blob/main/docs/testing.md",
-      "limitation": "Controlled exercises, not a general-purpose penetration testing range.",
+      "evidenceUrl": "https://github.com/Rizwan1821/riz-campus/blob/e03c1415b6a04a366d44d8bc85109eddb11e605f/docs/testing.md",
+      "limitation": "Exercises use synthetic evidence and require Docker.",
       "languages": [
         {
           "name": "Python",
@@ -306,16 +312,18 @@ const projects = {
           "name": "Linux",
           "iconifyClass": "simple-icons:linux"
         }
-      ]
+      ],
+      "screenshotUrl": "https://github.com/Rizwan1821/riz-campus/blob/e03c1415b6a04a366d44d8bc85109eddb11e605f/screenshots/session.png",
+      "changeUrl": "https://github.com/Rizwan1821/riz-campus/pull/1"
     },
     {
       "id": "riz-network",
       "name": "RIZ Network",
-      "description": "Local TCP service reachability checks and encrypted backup verification.",
+      "description": "RIZ Network serves private sites with Nginx and isolated application containers. It checks health before switching traffic and keeps the previous release for rollback.",
       "featured": false,
       "url": "https://github.com/Rizwan1821/riz-network",
-      "evidenceUrl": "https://github.com/Rizwan1821/riz-network/blob/main/docs/testing.md",
-      "limitation": "Reachability does not establish application health.",
+      "evidenceUrl": "https://github.com/Rizwan1821/riz-network/blob/c0dbf2479d2aa74ef1682621f4a00a9e572ebe05/docs/testing.md",
+      "limitation": "Live Tailscale and Headscale connectivity still needs validation.",
       "languages": [
         {
           "name": "Python",
@@ -329,16 +337,18 @@ const projects = {
           "name": "Linux",
           "iconifyClass": "simple-icons:linux"
         }
-      ]
+      ],
+      "screenshotUrl": "https://github.com/Rizwan1821/riz-network/blob/c0dbf2479d2aa74ef1682621f4a00a9e572ebe05/screenshots/probe-cli.png",
+      "changeUrl": "https://github.com/Rizwan1821/riz-network/pull/5"
     },
     {
       "id": "riz-vault",
       "name": "RIZ Vault",
-      "description": "Encrypted local document storage, source-line search and time-limited redacted excerpt sharing.",
+      "description": "RIZ Vault encrypts local documents. Recovery verifies an authenticated inventory before restoring files to a separate vault.",
       "featured": false,
       "url": "https://github.com/Rizwan1821/riz-vault",
-      "evidenceUrl": "https://github.com/Rizwan1821/riz-vault/blob/main/docs/testing.md",
-      "limitation": "Redactions require manual review.",
+      "evidenceUrl": "https://github.com/Rizwan1821/riz-vault/blob/43e4e28f2cc2857b4f8f9a35892539a1d4e84aee/docs/testing.md",
+      "limitation": "Rotation preserves earlier copies. Review redactions before sharing.",
       "languages": [
         {
           "name": "Python",
@@ -348,16 +358,18 @@ const projects = {
           "name": "SQLite",
           "iconifyClass": "simple-icons:sqlite"
         }
-      ]
+      ],
+      "screenshotUrl": "https://github.com/Rizwan1821/riz-vault/blob/43e4e28f2cc2857b4f8f9a35892539a1d4e84aee/screenshots/desktop.png",
+      "changeUrl": "https://github.com/Rizwan1821/riz-vault/pull/1"
     },
     {
       "id": "rz404",
       "name": "RZ404",
-      "description": "Privacy ledger for owner-supplied profile excerpts and exposure indicator changes.",
+      "description": "RZ404 compares owner-supplied records over time. A retention preview shows which records qualify for cleanup before any deletion.",
       "featured": false,
       "url": "https://github.com/Rizwan1821/rz404",
-      "evidenceUrl": "https://github.com/Rizwan1821/rz404/blob/main/docs/testing.md",
-      "limitation": "Not an internet-wide scanner.",
+      "evidenceUrl": "https://github.com/Rizwan1821/rz404/blob/4ae8d2baf36142155f07bc683ce487a4abc16c21/docs/testing.md",
+      "limitation": "The ledger covers material the owner provides.",
       "languages": [
         {
           "name": "Python",
@@ -367,16 +379,18 @@ const projects = {
           "name": "SQLite",
           "iconifyClass": "simple-icons:sqlite"
         }
-      ]
+      ],
+      "screenshotUrl": "https://github.com/Rizwan1821/rz404/blob/4ae8d2baf36142155f07bc683ce487a4abc16c21/screenshots/ledger.png",
+      "changeUrl": "https://github.com/Rizwan1821/rz404/pull/2"
     },
     {
       "id": "r1-shield",
       "name": "R1 Shield",
-      "description": "Multilingual scam-indicator review with optional local screenshot OCR.",
+      "description": "R1 Shield explains suspicious wording and URL patterns in English, Telugu and Hindi. Optional screenshot recognition runs locally.",
       "featured": false,
       "url": "https://github.com/Rizwan1821/r1-shield",
-      "evidenceUrl": "https://github.com/Rizwan1821/r1-shield/blob/main/docs/testing.md",
-      "limitation": "Rule-based warnings, not definitive fraud judgments.",
+      "evidenceUrl": "https://github.com/Rizwan1821/r1-shield/blob/d769bae59d689c952765652c5559ddb7c4af3eec/docs/testing.md",
+      "limitation": "The 36-message synthetic evaluation missed three positive cases and flagged three negative cases.",
       "languages": [
         {
           "name": "Python",
@@ -386,16 +400,18 @@ const projects = {
           "name": "JavaScript",
           "iconifyClass": "simple-icons:javascript"
         }
-      ]
+      ],
+      "screenshotUrl": "https://github.com/Rizwan1821/r1-shield/blob/d769bae59d689c952765652c5559ddb7c4af3eec/screenshots/telugu-review.png",
+      "changeUrl": "https://github.com/Rizwan1821/r1-shield/pull/2"
     },
     {
       "id": "rz-verify",
       "name": "RZ Verify",
-      "description": "Evidence dossiers for job and internship claims and conflicting observations.",
+      "description": "RZ Verify keeps dated evidence for hiring claims, including corrections and disagreements. Reviewers can compare a case against a saved fingerprint.",
       "featured": false,
       "url": "https://github.com/Rizwan1821/rz-verify",
-      "evidenceUrl": "https://github.com/Rizwan1821/rz-verify/blob/main/docs/testing.md",
-      "limitation": "Does not certify employers or recruiters.",
+      "evidenceUrl": "https://github.com/Rizwan1821/rz-verify/blob/1e3d613eefec3af8b8020b67df130d0eea945783/docs/testing.md",
+      "limitation": "A matching fingerprint cannot establish recruiter identity.",
       "languages": [
         {
           "name": "Python",
@@ -405,7 +421,9 @@ const projects = {
           "name": "SQLite",
           "iconifyClass": "simple-icons:sqlite"
         }
-      ]
+      ],
+      "screenshotUrl": "https://github.com/Rizwan1821/rz-verify/blob/1e3d613eefec3af8b8020b67df130d0eea945783/screenshots/dossier.png",
+      "changeUrl": "https://github.com/Rizwan1821/rz-verify/pull/2"
     }
   ]
 };

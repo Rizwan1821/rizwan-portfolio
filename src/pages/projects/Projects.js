@@ -15,6 +15,7 @@ class Projects extends React.Component {
     return (
       <div className="projects-main">
         <Header theme={theme} />
+        <main>
         <div className="basic-projects">
           <Fade bottom duration={2000} distance="40px">
             <div className="projects-heading-div">
@@ -38,7 +39,7 @@ class Projects extends React.Component {
             <GithubRepoCard repo={project} theme={theme} key={project.id} />
           ))}
         </div>
-        <h2>Project archive</h2>
+        <h2>Private hosting, privacy and verification</h2>
         <div className="repo-cards-div-main">
           {projects.data.filter(project => !project.featured).map(project => <GithubRepoCard repo={project} theme={theme} key={project.id} />)}
         </div>
@@ -49,6 +50,7 @@ class Projects extends React.Component {
           newTab={true}
           theme={theme}
         />
+        </main>
         <Footer theme={theme} onToggle={this.props.onToggle} />
         <TopButton theme={theme} />
       </div>
