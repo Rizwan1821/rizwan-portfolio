@@ -11,3 +11,14 @@
     margin: 20px;
   }
 }
+
+.accord-panel summary {
+  text-align: left;
+  font-size: 1.1rem;
+  border: 1px solid;
+  border-radius: 5px;
+  padding: 1rem;
+  margin: 0.4rem 0;
+  cursor: pointer;
+}
+.accord-panel summary:focus-visible { outline: 2px solid currentColor; }

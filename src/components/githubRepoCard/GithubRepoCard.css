@@ -120,3 +120,20 @@
     font-size: 14px;
   }
 }
+
+/* Recruiter-facing case summaries */
+.repo-card-div { cursor: default; border: 1px solid; border-radius: 6px; min-width: 0; flex: 1 1 40%; text-align: left; }
+.repo-description { display: block; overflow: visible; line-height: 1.6; }
+.repo-limitation { font-size: 14px; line-height: 1.5; }
+.repo-actions { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 18px; }
+.repo-actions a { text-decoration: underline; font-weight: 600; }
+.repo-actions a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.featured-grid { margin: 24px 0 !important; }
+@media (max-width: 768px) { .repo-card-div { flex-basis: 100%; padding: 20px; } }
+@media (prefers-reduced-motion: reduce) { .repo-card-div { transition: none; } }
+
+.repo-card-div { display: flex; flex-direction: column; overflow-wrap: anywhere; }
+.repo-card-div .repo-description { -webkit-line-clamp: unset; margin-bottom: 0; }
+.repo-card-div .repo-stack { margin: auto 0 0; padding-top: .75rem; font-weight: 600; }
+.repo-actions { gap: .25rem 1.1rem; }
+.repo-actions a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: .2em; }

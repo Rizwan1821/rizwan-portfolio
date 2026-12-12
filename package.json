@@ -4,39 +4,28 @@
   "version": "0.1.0",
   "homepage": ".",
   "scripts": {
-    "build": "react-scripts --openssl-legacy-provider build",
+    "build": "node build.mjs",
     "predeploy": "npm run build",
     "deploy": "gh-pages -b gh-pages -d build",
-    "eject": "react-scripts eject",
-    "start": "react-scripts --openssl-legacy-provider start",
-    "test": "react-scripts test"
+    "start": "node build.mjs --serve",
+    "test": "node build.mjs --test"
   },
   "dependencies": {
-    "apollo-boost": "^0.4.4",
-    "baseui": "^9.65.3",
-    "chart.js": "^2.9.3",
-    "gh-pages": "^2.1.1",
-    "node-fetch": "^2.6.0",
-    "pdfjs-dist": "^2.12.313",
-    "prettier-package-json": "^2.1.3",
-    "react": "^16.10.2",
-    "react-bootstrap": "^1.0.0-beta.16",
-    "react-chartjs-2": "^2.9.0",
-    "react-dom": "^16.10.2",
-    "react-helmet": "^6.1.0",
-    "react-pdf": "^5.7.1",
-    "react-reveal": "^1.2.2",
-    "react-router-dom": "^5.1.2",
-    "react-scripts": "3.2.0",
-    "styled-components": "^5.1.1",
-    "styletron-engine-atomic": "^1.4.6",
-    "styletron-react": "^5.2.7"
+    "react": "16.14.0",
+    "react-bootstrap": "1.6.8",
+    "react-dom": "16.14.0",
+    "react-helmet": "6.1.0",
+    "react-is": "16.13.1",
+    "react-reveal": "1.2.2",
+    "react-router-dom": "5.3.4",
+    "styled-components": "5.3.11"
   },
   "devDependencies": {
-    "dotenv": "^6.2.0",
-    "husky": "^4.2.5",
-    "lint-staged": "^10.2.11",
-    "prettier": "2.0.5"
+    "dotenv": "^16.6.1",
+    "esbuild": "0.28.2",
+    "gh-pages": "^6.3.0",
+    "jsdom": "^27.4.0",
+    "node-fetch": "^2.7.0"
   },
   "browserslist": {
     "production": [
@@ -49,17 +38,5 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
-  },
-  "eslintConfig": {
-    "extends": "react-app"
-  },
-  "husky": {
-    "hooks": {
-      "pre-commit": "lint-staged"
-    }
-  },
-  "lint-staged": {
-    "*.json": "prettier-package-json --write",
-    "*.{js,css,md}": "prettier --write"
   }
 }

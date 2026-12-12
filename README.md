@@ -19,46 +19,24 @@ I created this portfolio to bring my projects, technical skills, and experience 
 - HTML5
 - CSS3
 
-## Run It Locally
+## Run locally
 
-Make sure Node.js and npm are installed on your computer.
+Use Node.js 24 and npm. From the repository root run
 
-Clone the repository:
-
-```bash
-git clone https://github.com/Rizwan1821/rizwan-portfolio.git
-```
-
-Move into the project directory:
-
-```bash
-cd rizwan-portfolio
-```
-
-Install the dependencies:
-
-```bash
-npm install
-```
-
-Start the development server:
-
-```bash
+```sh
+npm ci --ignore-scripts --no-audit --no-fund
+npm audit --audit-level=high
+npm test
+npm run build
 npm start
 ```
 
-The website should be available at `http://localhost:3000`.
+Open http://127.0.0.1:3000/projects. The development server watches source changes. Restart after editing the HTML template or public files. Compose binds the preview to 127.0.0.1 on port 3001. For production, serve the generated build directory at the site root with directory indexes enabled. The build generates entry pages for all public routes, including /projects/ and /resume/. Keep the history fallback for other paths when supported. Keep the previous build to roll back. No API keys or write permissions are needed to build.
 
-## Create a Production Build
+## How to check an update
 
-```bash
-npm run build
-```
+The project list in src/portfolio.js links to revision-specific documents and screenshots. Check both against the cited Git tree before updating a revision. The linked images illustrate the repository examples and may predate the latest change. The home page shows four featured projects. The projects page contains all nine. The resume page uses the browser PDF viewer and keeps a separate download link.
 
-This creates an optimized production version of the website.
+The tests mount the React application, check the repository list and evidence URLs, and verify the local resume fallback. The build uses esbuild and includes linked third-party notices. A native keyboard-accessible disclosure replaces the previous accordion dependency. React Reveal still emits a lifecycle warning in development. Validate the actual hosted routes, third-party icon availability and browser PDF support separately before deploying.
 
-## A Note
-
-I'm continuously working on improving my portfolio and adding new projects as I develop my skills.
-
-Thanks for stopping by!
+Project presentation and build maintenance were AI-assisted. Automated checks are separate from personal field testing.

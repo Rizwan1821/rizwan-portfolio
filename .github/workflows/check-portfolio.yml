@@ -1,0 +1,32 @@
+name: Portfolio checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm audit --audit-level=high
+      - run: npm test
+      - run: npm run build
+      - name: Verify production entry points
+        run: |
+          node --input-type=module <<'JS'
+          import { readFileSync, statSync } from 'node:fs';
+          const html = readFileSync('build/index.html', 'utf8');
+          for (const ext of ['css', 'js']) {
+            const path = html.match(new RegExp('/index-[A-Z0-9]+[.]' + ext + '"'))[0].slice(0, -1);
+            if (!statSync('build' + path).size) throw Error(path);
+          }
+          for (const route of ['home','projects','education','experience','contact','resume','splash']) {
+            if (readFileSync('build/' + route + '/index.html', 'utf8') !== html) throw Error(route);
+          }
+          JS

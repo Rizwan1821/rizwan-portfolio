@@ -1,7 +1,7 @@
 /* Personal portfolio content */
 
 const settings = {
-  isSplash: true,
+  isSplash: false,
 };
 
 const seo = {
@@ -19,7 +19,7 @@ const greeting = {
   logo_name: "RizwanAbdul",
   nickname: "Cybersecurity Undergraduate",
   subTitle:
-    "Cybersecurity undergraduate focused on Security Operations, Network Security, Digital Forensics, Threat Detection, Incident Response, and Security Analysis.",
+    "B.Tech CSE (Cyber Security), expected 2027. Interested in defensive security, application security and secure software engineering. Open to technical internships. Explore my AI-assisted project portfolio and documented engineering exercises.",
   resumeLink: "/resume",
   portfolio_repository: "https://github.com/Rizwan1821",
   githubProfile: "https://github.com/Rizwan1821",
@@ -161,12 +161,39 @@ const certifications = {
 };
 
 const experience = {
-  title: "Hands-on Security Experience",
-  subtitle: "Security Practice & Investigation Work",
+  title: "Experience & Security Practice",
+  subtitle: "Internships and independent learning",
   description:
     "Hands-on cybersecurity work covering network traffic inspection, Linux and Kali Linux experimentation, digital forensics, RAM acquisition, disk imaging, and security investigation fundamentals.",
   header_image_path: "experience.svg",
   sections: [
+    {
+      title: "Internships",
+      experiences: [
+        {
+          title: "Cybersecurity Intern",
+          company: "Synthoquest Private Limited",
+          logo_path: "education.svg",
+          duration: "18 May – 3 July 2026",
+          description: "Studied network security, threat analysis and incident response in a programme run with APSCHE.",
+        },
+        {
+          title: "Cybersecurity Intern",
+          company: "Datavalley India Pvt. Ltd.",
+          logo_path: "education.svg",
+          duration: "5 May – 27 June 2026",
+          location: "Online",
+          description: "Completed a short-term cybersecurity internship in collaboration with APSCHE.",
+        },
+        {
+          title: "Cloud Computing Intern",
+          company: "Micro Information Technology Services",
+          logo_path: "education.svg",
+          duration: "One month in 2025",
+          description: "Completed the cloud computing internship programme. The certificate was issued on 1 June 2025.",
+        },
+      ],
+    },
     {
       title: "Security Projects",
       experiences: [
@@ -209,48 +236,219 @@ const experience = {
 };
 
 const projectsHeader = {
-  title: "Cybersecurity Projects",
-  description:
-    "Selected projects and practical work aligned with my cybersecurity, networking, digital forensics, and web development experience.",
-  avatar_image_path: "projects_image.svg",
+  "title": "Security engineering projects",
+  "description": "Explore the implementation, test notes and screenshots for each project. Development was AI-assisted. The linked checks document automated testing.",
+  "avatar_image_path": "projects_image.svg"
 };
 
 const projects = {
-  data: [
+  "data": [
     {
-      id: "network-traffic-analysis",
-      name: "Network Traffic Analysis & Security Monitoring",
-      description:
-        "Wireshark-based packet capture and analysis covering HTTP traffic, source/destination IP filtering, Apache and MySQL communication, protocols, ports, endpoints, and traffic flows.",
-      languages: [
-        { name: "Wireshark", iconifyClass: "simple-icons:wireshark" },
-        { name: "TCP/IP", iconifyClass: "simple-icons:internetexplorer" },
-        { name: "HTTP", iconifyClass: "simple-icons:googlechrome" },
+      "id": "firehothram",
+      "name": "FireHothram — Ember Trap",
+      "description": "CHINNU links defensive sensor events to incident review. Administrative decisions and their audit entries share one database transaction.",
+      "featured": true,
+      "url": "https://github.com/Rizwan1821/firehothram",
+      "evidenceUrl": "https://github.com/Rizwan1821/firehothram/blob/69f7830a7b6738f3e32d0d0c4914bd665bb61583/docs/VERIFICATION.md",
+      "limitation": "Signed audit records cover new events. Older events have no retroactive signature.",
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "ion-logo-python"
+        },
+        {
+          "name": "Flask",
+          "iconifyClass": "simple-icons:flask"
+        },
+        {
+          "name": "SQLite",
+          "iconifyClass": "simple-icons:sqlite"
+        }
       ],
+      "screenshotUrl": "https://github.com/Rizwan1821/firehothram/blob/69f7830a7b6738f3e32d0d0c4914bd665bb61583/docs/images/chinnu-response.png",
+      "changeUrl": "https://github.com/Rizwan1821/firehothram/pull/1"
     },
     {
-      id: "digital-forensics-memory-analysis",
-      name: "Digital Forensics & Memory Analysis",
-      description:
-        "Hands-on forensic exercises involving volatile memory acquisition, disk imaging, evidence integrity, and Linux-based evidence collection using LiME and DCFLDD.",
-      languages: [
-        { name: "Kali Linux", iconifyClass: "simple-icons:kalilinux" },
-        { name: "LiME", iconifyClass: "simple-icons:linux" },
-        { name: "DCFLDD", iconifyClass: "simple-icons:linux" },
+      "id": "TraceLock",
+      "name": "TraceLock",
+      "description": "TraceLock processes authentication logs in time windows and records a source digest so an investigator can verify the resulting journal.",
+      "featured": true,
+      "url": "https://github.com/Rizwan1821/TraceLock",
+      "evidenceUrl": "https://github.com/Rizwan1821/TraceLock/blob/036b508c4c42b050efdc9bb4dab02e6b4e792b14/LEARNING.md",
+      "limitation": "A reviewer needs a trusted reference digest to detect replacement of the entire journal.",
+      "languages": [
+        {
+          "name": "Java",
+          "iconifyClass": "simple-icons:openjdk"
+        },
+        {
+          "name": "Maven",
+          "iconifyClass": "simple-icons:apachemaven"
+        }
       ],
+      "screenshotUrl": "https://github.com/Rizwan1821/TraceLock/blob/036b508c4c42b050efdc9bb4dab02e6b4e792b14/docs/images/triage-run.png",
+      "changeUrl": "https://github.com/Rizwan1821/TraceLock/pull/3"
     },
     {
-      id: "urbanseva",
-      name: "UrbanSeva — Community Service Platform",
-      description:
-        "Web platform for connecting users with local service providers, including profile management, administrative operations, server-side logic, API communication, and access-control considerations.",
-      languages: [
-        { name: "Node.js", iconifyClass: "devicon-plain:nodejs-wordmark" },
-        { name: "JavaScript", iconifyClass: "logos-javascript" },
-        { name: "REST APIs", iconifyClass: "simple-icons:fastapi" },
+      "id": "rz-guard",
+      "name": "RZ Guard",
+      "description": "RZ Guard compares source revisions, flags gaps in scan coverage and exports review findings. An interrupted scan returns an error and leaves history untouched.",
+      "featured": true,
+      "url": "https://github.com/Rizwan1821/rz-guard",
+      "evidenceUrl": "https://github.com/Rizwan1821/rz-guard/blob/3da3a172812502f28dc01fac6f3e9cb53157666f/docs/testing.md",
+      "limitation": "Static rules can miss issues. Each finding needs review.",
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "ion-logo-python"
+        },
+        {
+          "name": "JavaScript",
+          "iconifyClass": "simple-icons:javascript"
+        },
+        {
+          "name": "SQLite",
+          "iconifyClass": "simple-icons:sqlite"
+        }
       ],
+      "screenshotUrl": "https://github.com/Rizwan1821/rz-guard/blob/3da3a172812502f28dc01fac6f3e9cb53157666f/screenshots/review-desk.png",
+      "changeUrl": "https://github.com/Rizwan1821/rz-guard/pull/2"
     },
-  ],
+    {
+      "id": "riz-campus",
+      "name": "R1 Arena",
+      "description": "R1 Arena runs short defensive exercises in isolated Docker sessions. A failed cleanup keeps its slot reserved until the service reconciles the container state.",
+      "featured": true,
+      "url": "https://github.com/Rizwan1821/riz-campus",
+      "evidenceUrl": "https://github.com/Rizwan1821/riz-campus/blob/e03c1415b6a04a366d44d8bc85109eddb11e605f/docs/testing.md",
+      "limitation": "Exercises use synthetic evidence and require Docker.",
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "ion-logo-python"
+        },
+        {
+          "name": "Docker",
+          "iconifyClass": "simple-icons:docker"
+        },
+        {
+          "name": "Linux",
+          "iconifyClass": "simple-icons:linux"
+        }
+      ],
+      "screenshotUrl": "https://github.com/Rizwan1821/riz-campus/blob/e03c1415b6a04a366d44d8bc85109eddb11e605f/screenshots/session.png",
+      "changeUrl": "https://github.com/Rizwan1821/riz-campus/pull/1"
+    },
+    {
+      "id": "riz-network",
+      "name": "RIZ Network",
+      "description": "RIZ Network serves private sites with Nginx and isolated application containers. It checks health before switching traffic and keeps the previous release for rollback.",
+      "featured": false,
+      "url": "https://github.com/Rizwan1821/riz-network",
+      "evidenceUrl": "https://github.com/Rizwan1821/riz-network/blob/293bd7db188e5be88cf0d350a286496e93ac297e/docs/testing.md",
+      "limitation": "Live Tailscale and Headscale connectivity still needs validation.",
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "ion-logo-python"
+        },
+        {
+          "name": "SQLite",
+          "iconifyClass": "simple-icons:sqlite"
+        },
+        {
+          "name": "Linux",
+          "iconifyClass": "simple-icons:linux"
+        }
+      ],
+      "screenshotUrl": "https://github.com/Rizwan1821/riz-network/blob/293bd7db188e5be88cf0d350a286496e93ac297e/screenshots/probe-cli.png",
+      "changeUrl": "https://github.com/Rizwan1821/riz-network/pull/6"
+    },
+    {
+      "id": "riz-vault",
+      "name": "RIZ Vault",
+      "description": "RIZ Vault encrypts local documents. Recovery verifies an authenticated inventory before restoring files to a separate vault.",
+      "featured": false,
+      "url": "https://github.com/Rizwan1821/riz-vault",
+      "evidenceUrl": "https://github.com/Rizwan1821/riz-vault/blob/43e4e28f2cc2857b4f8f9a35892539a1d4e84aee/docs/testing.md",
+      "limitation": "Rotation preserves earlier copies. Review redactions before sharing.",
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "ion-logo-python"
+        },
+        {
+          "name": "SQLite",
+          "iconifyClass": "simple-icons:sqlite"
+        }
+      ],
+      "screenshotUrl": "https://github.com/Rizwan1821/riz-vault/blob/43e4e28f2cc2857b4f8f9a35892539a1d4e84aee/screenshots/desktop.png",
+      "changeUrl": "https://github.com/Rizwan1821/riz-vault/pull/1"
+    },
+    {
+      "id": "rz404",
+      "name": "RZ404",
+      "description": "RZ404 compares owner-supplied records over time. A retention preview shows which records qualify for cleanup before any deletion.",
+      "featured": false,
+      "url": "https://github.com/Rizwan1821/rz404",
+      "evidenceUrl": "https://github.com/Rizwan1821/rz404/blob/4ae8d2baf36142155f07bc683ce487a4abc16c21/docs/testing.md",
+      "limitation": "The ledger covers material the owner provides.",
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "ion-logo-python"
+        },
+        {
+          "name": "SQLite",
+          "iconifyClass": "simple-icons:sqlite"
+        }
+      ],
+      "screenshotUrl": "https://github.com/Rizwan1821/rz404/blob/4ae8d2baf36142155f07bc683ce487a4abc16c21/screenshots/ledger.png",
+      "changeUrl": "https://github.com/Rizwan1821/rz404/pull/2"
+    },
+    {
+      "id": "r1-shield",
+      "name": "R1 Shield",
+      "description": "R1 Shield explains suspicious wording and URL patterns in English, Telugu and Hindi. Optional screenshot recognition runs locally.",
+      "featured": false,
+      "url": "https://github.com/Rizwan1821/r1-shield",
+      "evidenceUrl": "https://github.com/Rizwan1821/r1-shield/blob/d769bae59d689c952765652c5559ddb7c4af3eec/docs/testing.md",
+      "limitation": "The 36-message synthetic evaluation missed three positive cases and flagged three negative cases.",
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "ion-logo-python"
+        },
+        {
+          "name": "JavaScript",
+          "iconifyClass": "simple-icons:javascript"
+        }
+      ],
+      "screenshotUrl": "https://github.com/Rizwan1821/r1-shield/blob/d769bae59d689c952765652c5559ddb7c4af3eec/screenshots/telugu-review.png",
+      "changeUrl": "https://github.com/Rizwan1821/r1-shield/pull/2"
+    },
+    {
+      "id": "rz-verify",
+      "name": "RZ Verify",
+      "description": "RZ Verify keeps dated evidence for hiring claims, including corrections and disagreements. Reviewers can compare a case against a saved fingerprint.",
+      "featured": false,
+      "url": "https://github.com/Rizwan1821/rz-verify",
+      "evidenceUrl": "https://github.com/Rizwan1821/rz-verify/blob/1e3d613eefec3af8b8020b67df130d0eea945783/docs/testing.md",
+      "limitation": "A matching fingerprint cannot establish recruiter identity.",
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "ion-logo-python"
+        },
+        {
+          "name": "SQLite",
+          "iconifyClass": "simple-icons:sqlite"
+        }
+      ],
+      "screenshotUrl": "https://github.com/Rizwan1821/rz-verify/blob/1e3d613eefec3af8b8020b67df130d0eea945783/screenshots/dossier.png",
+      "changeUrl": "https://github.com/Rizwan1821/rz-verify/pull/2"
+    }
+  ]
 };
 
 const publicationsHeader = {
