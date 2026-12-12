@@ -1,21 +1,27 @@
 import React from "react";
-import ProjectLanguages from "../../components/projectLanguages/ProjectLanguages";
 import "./GithubRepoCard.css";
-import { Fade } from "react-reveal";
 
 export default function GithubRepoCard({ repo, theme }) {
+  const links = [
+    ["Source code", repo.url],
+    ["Documentation", repo.evidenceUrl],
+    ["Screenshot", repo.screenshotUrl],
+    ["Code review", repo.changeUrl],
+  ];
   return (
-    <article className="repo-card-div" style={{ backgroundColor: theme.highlight, borderColor: theme.secondaryText }}>
-      <Fade bottom duration={800} distance="20px">
-        <h3 className="repo-name" style={{ color: theme.text }}>{repo.name}</h3>
-        <p className="repo-description" style={{ color: theme.text }}>{repo.description}</p>
-        {repo.limitation && <p className="repo-limitation" style={{color: theme.secondaryText}}>{repo.limitation}</p>}
-        <ProjectLanguages className="repo-languages" logos={repo.languages || []} />
-        <div className="repo-actions">
-          {repo.url && <a href={repo.url} target="_blank" rel="noopener noreferrer" style={{color: theme.text}}>Source code</a>}
-          {repo.evidenceUrl && <a href={repo.evidenceUrl} target="_blank" rel="noopener noreferrer" style={{color: theme.text}}>Repository documentation</a>}
-        </div>
-      </Fade>
+    <article className="repo-card-div" aria-labelledby={repo.id}
+      style={{ backgroundColor: theme.highlight, color: theme.text, borderColor: theme.headerColor }}>
+      <h3 className="repo-name" id={repo.id} style={{ color: theme.text }}>{repo.name}</h3>
+      <p className="repo-description">{repo.description}</p>
+      <p className="repo-limitation" style={{ color: theme.secondaryText }}>{repo.limitation}</p>
+      <p className="repo-stack">{repo.languages.map(lang => lang.name).join(" · ")}</p>
+      <div className="repo-actions">
+        {links.map(([label, url]) => (
+          <a key={label} href={url} target="_blank" rel="noopener noreferrer"
+             aria-label={label + " for " + repo.name + " (new tab)"}
+             style={{ color: theme.imageHighlight }}>{label}</a>
+        ))}
+      </div>
     </article>
   );
 }

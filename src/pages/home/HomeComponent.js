@@ -22,7 +22,7 @@ class Home extends Component {
             {projects.data.filter(project => project.featured).map(project => <GithubRepoCard key={project.id} repo={project} theme={this.props.theme} />)}
           </div>
           <p><Link to="/projects" style={{color: this.props.theme.text}}>Explore all projects and documentation</Link></p>
-          <p>Independent hands-on test reports will be added as experiments are completed.</p>
+          <p>AI-assisted development. Each project links to its changes, test notes and a screenshot.</p>
         </section>
         <Skills theme={this.props.theme} />
         <Footer theme={this.props.theme} />
