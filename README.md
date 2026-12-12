@@ -31,7 +31,7 @@ npm run build
 npm start
 ```
 
-Open http://127.0.0.1:3000/projects. The development server watches source changes. Restart after editing the HTML template or public files. Compose binds the preview to 127.0.0.1 on port 3001. For production, serve the generated build directory at the site root with history fallback to index.html. Keep the previous build to roll back. No API keys or write permissions are needed to build.
+Open http://127.0.0.1:3000/projects. The development server watches source changes. Restart after editing the HTML template or public files. Compose binds the preview to 127.0.0.1 on port 3001. For production, serve the generated build directory at the site root with directory indexes enabled. The build generates entry pages for all public routes, including /projects/ and /resume/. Keep the history fallback for other paths when supported. Keep the previous build to roll back. No API keys or write permissions are needed to build.
 
 ## How to check an update
 

@@ -45,6 +45,11 @@ if (testing) {
     }
   }
   await writeFile("build/index.html", html);
+  // Static servers can resolve these routes without an application-wide rewrite.
+  for (const route of ["home", "projects", "education", "experience", "contact", "resume", "splash"]) {
+    await mkdir("build/" + route, { recursive: true });
+    await writeFile("build/" + route + "/index.html", html);
+  }
   if (serve) {
     await ctx.watch();
     const { port } = await ctx.serve({ host: process.env.HOST || "127.0.0.1",

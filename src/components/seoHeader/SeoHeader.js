@@ -4,8 +4,6 @@ import {
   greeting,
   seo,
   socialMediaLinks,
-  experience,
-  contactPageData,
   certifications,
 } from "../../portfolio.js";
 
@@ -19,13 +17,6 @@ function SeoHeader() {
     .forEach((media) => {
       sameAs.push(media.link);
     });
-
-  let mail = socialMediaLinks
-    .find((media) => media.link.startsWith("mailto"))
-    .link.substring("mailto:".length);
-  let job = experience.sections
-    ?.flatMap((section) => section.experiences || [])
-    ?.at(0);
 
   let credentials = [];
   certifications.certifications.forEach((certification) => {
@@ -42,26 +33,8 @@ function SeoHeader() {
     "@type": "Person",
     name: greeting.title,
     url: seo?.og?.url,
-    email: mail,
-    telephone: contactPageData.phoneSection?.subtitle,
-    sameAs: sameAs,
-    jobTitle: job?.title || greeting.nickname,
-    ...(job?.company
-      ? {
-          worksFor: {
-            "@type": "Organization",
-            name: job.company,
-          },
-        }
-      : {}),
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: contactPageData.addressSection?.locality,
-      addressRegion: contactPageData.addressSection?.region,
-      addressCountry: contactPageData.addressSection?.country,
-      postalCode: contactPageData.addressSection?.postalCode,
-      streetAddress: contactPageData.addressSection?.streetAddress,
-    },
+    sameAs,
+    description: seo.description,
     hasCredential: credentials,
   };
   return (
