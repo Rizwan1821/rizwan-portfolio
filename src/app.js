@@ -79,7 +79,7 @@ export function createApp(React, base) {
     h(
       "section",
       { id, className: "section " + cls },
-      React.Children.toArray(children),
+      ...children,
     );
   const signature = () => h("span", { className: "signature" }, "Rizwan Abdul");
   const initialRoute = () => {
